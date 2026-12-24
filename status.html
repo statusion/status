@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="cs">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Status</title>
+<style>
+  :root { --green: #005e1d; --dark: #1d2420; --gray: #f2f3f2; }
+  * { box-sizing: border-box; }
+  body { margin: 0; font: 17px/1.55 Arial, Helvetica, sans-serif; color: var(--dark); background: #fff; }
+  a { color: var(--green); }
+  iframe { width: 100%; height: 100%; border: 0; }
+  img { display: block; width: 100%; height: 100%; object-fit: cover; }
+  .wrap { max-width: 1100px; margin: 0 auto; padding: 0 20px; }
+  .top { background: var(--gray); font-size: .8rem; }
+  .top .wrap { display: flex; justify-content: flex-end; gap: 20px; padding-top: 6px; padding-bottom: 6px; }
+  .top a { color: var(--dark); text-decoration: none; }
+  header .wrap { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px; padding-top: 18px; padding-bottom: 18px; }
+  .logo { font-size: 1.8rem; font-weight: bold; color: var(--green); text-transform: uppercase; text-decoration: none; }
+  nav a { margin-right: 22px; color: var(--dark); font-weight: bold; text-decoration: none; }
+  nav a:hover { color: var(--green); }
+  .photo { background: #c9d0cb; min-height: 220px; }
+  .hero .photo { height: 440px; }
+  .band { background: var(--green); color: #fff; }
+  .band .wrap { padding-top: 24px; padding-bottom: 28px; }
+  h1, h2, h3 { line-height: 1.2; margin: 0 0 .4em; }
+  h1 { font-size: 2.2rem; }
+  .button { display: inline-block; padding: 10px 22px; background: #fff; color: var(--green); font-weight: bold; text-decoration: none; }
+  section { padding-top: 48px; }
+  .row { display: grid; grid-template-columns: 1fr 1fr; margin-bottom: 24px; background: var(--gray); }
+  .row .text { padding: 28px; }
+  .row:nth-of-type(even) .photo { order: 2; }
+  .tiles { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+  .tiles .photo { height: 180px; min-height: 0; margin-bottom: 10px; }
+  .date { font-size: .85rem; color: #666; margin: 0 0 .5em; }
+  footer { margin-top: 60px; background: var(--dark); color: #fff; font-size: .85rem; }
+  footer .wrap { padding-top: 28px; padding-bottom: 28px; }
+  footer a { color: #fff; }
+  @media (max-width: 700px) {
+    .row, .tiles { grid-template-columns: 1fr; }
+    .row:nth-of-type(even) .photo { order: 0; }
+    .hero .photo { height: 240px; }
+  }
+</style>
+</head>
+<body>
+
+<div class="top"><div class="wrap"><a href="posadka.html">O nás</a><a href="#kontakt">Kontakt</a></div></div>
+
+<header><div class="wrap">
+  <a class="logo" href="blog.html">Status</a>
+  <nav><a href="status.html">Status</a><a href="edu.html">Status Edu</a><a href="agro.html">Status Agro</a><a href="posadka.html">Posádka</a></nav>
+</div></header>
+
+<main class="wrap">
+  <section>
+    <h1>Status</h1>
+    <p>Drift, stavění a naše další pitomosti.</p>
+    <!-- NOVÝ PŘÍSPĚVEK: zkopíruj celý <article> a vlož ho sem nahoru -->
+    <article class="row">
+      <div class="photo"></div>
+      <div class="text"><p class="date">[datum], [místo]</p><h3>[Nadpis]</h3><p>[Text příspěvku.]</p></div>
+    </article>
+    <h2>Videa</h2>
+    <div class="tiles"><div><div class="photo"></div><h3>[Název videa]</h3></div></div>
+  </section>
+</main>
+
+<footer id="kontakt"><div class="wrap">
+  <p>Napište nám: <a href="mailto:vas@email.cz">vas@email.cz</a></p>
+  <p>&copy; 2026 Status</p>
+</div></footer>
+
+</body>
+</html>
