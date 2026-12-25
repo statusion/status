@@ -1,0 +1,27 @@
+media:
+  input: media
+  output: media
+content:
+  - name: status
+    label: Status
+    type: file
+    path: status.json
+    list: true
+    fields: &pole
+      - { name: nadpis, label: Nadpis, type: string }
+      - { name: datum, label: Datum, type: date }
+      - { name: text, label: Text, type: text }
+      - { name: foto, label: Fotka, type: image }
+      - { name: video, label: Odkaz na YouTube video, type: string }
+  - name: edu
+    label: Status Edu
+    type: file
+    path: edu.json
+    list: true
+    fields: *pole
+  - name: agro
+    label: Status Agro
+    type: file
+    path: agro.json
+    list: true
+    fields: *pole
