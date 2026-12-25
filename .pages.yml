@@ -34,3 +34,19 @@ content:
       - { name: jmeno, label: Jméno, type: string }
       - { name: text, label: O mně, type: text }
       - { name: foto, label: Fotka, type: image }
+  - name: awards
+    label: Awards
+    type: file
+    path: awards.json
+    list: true
+    fields:
+      - { name: nazev, label: Kategorie, type: string }
+      - name: lide
+        label: Lidé
+        type: object
+        list: true
+        fields:
+          - { name: jmeno, label: Jméno, type: string }
+          - { name: popis, label: Popis, type: string }
+          - { name: foto, label: Fotka, type: image }
+          - { name: vitez, label: Vítěz, type: boolean }
